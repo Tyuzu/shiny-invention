@@ -1,0 +1,2 @@
+-- Initial schema placeholder.
+-- Add versioned migrations as the app evolves.
